@@ -6,6 +6,7 @@
 }
 body{
     background: wheat;
+    overflow-x: hidden;
 }
 .box{
     border: 6px solid purple;
@@ -13,9 +14,55 @@ body{
     background: black;
     color: white;
     padding: 10px;
+    height:150px;
+   text-align: center;
 }
-.box p{
-visibility: hidden;
-width: 240px;
-margin: 10px auto 0;
+p{
+    visibility: hidden;
+    width: 240px;
+    margin: 10px auto 0;
+    opacity: 0;
+    transition: 0.5s;
+}
+.ul-quiz{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.ul-quiz li button{
+    margin: 10px;
+    height: 50px;
+    width: 50px;
+    border-radius: 150px;
+    font-size:large;
+    border: 2px solid white;
+    background: none;
+    color: white;
+    cursor: pointer;
+    transition: 0.5s;
+}
+.ul-quiz li button:hover{
+    background: plum;
+    color:  black;
+    transform: scale(1.15);
+}
+.question-clicked {
+    background: purple;
+    border: 5px solid black;
+    color: salmon;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.show{
+    visibility: visible;
+    opacity: 1; 
+    color: white;
+}
+.mousemove{
+    height: 50px;
+    width: 50px;
+    border: 2px solid powderblue;
+    position: absolute;
+    border-radius: 50%;
+    transform: translate(-50%,-50%);
+    z-index: -123;
 }
